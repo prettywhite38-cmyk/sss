@@ -1,0 +1,33 @@
+.server-settings {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.chart-card {
+  margin-top: 1.5rem;
+}
+
+.chart-container {
+  margin-top: 1rem;
+}
+
+.settings-form {
+  max-width: 600px;
+}
+
+.form-help {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.toggle-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toggle-group > div {
+  flex: 1;
+}

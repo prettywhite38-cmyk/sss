@@ -1,0 +1,72 @@
+.automod-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.automod-toggles {
+  display: grid;
+  gap: 1rem;
+}
+
+.toggle-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.toggle-info h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.toggle-info p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.add-word-form {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.add-word-form .form-input {
+  flex: 1;
+}
+
+.banned-words-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.word-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--bg-secondary);
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+}
+
+.word-tag button {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.word-tag button:hover {
+  color: var(--danger);
+}
+
+.empty-text {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}

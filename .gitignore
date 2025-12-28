@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Database
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Build outputs
+dashboard/dist/
+dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Lock files (optional - uncomment if needed)
+# package-lock.json
+# yarn.lock
